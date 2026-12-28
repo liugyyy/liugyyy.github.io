@@ -7,9 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to my personal homepage! My name is Gaoyuan Liu. I am an incoming PhD student in Department of Industrial Engineering at Tsinghua University in 2026 Fall.
+I am a PhD student in the Department of Industrial Engineering at Tsinghua University, advised by [Prof. Junyi Liu](https://www.ie.tsinghua.edu.cn/eng/info/1051/1035.htm).
 
-
-
-
-
+My research interests include first-order methods for nonsmooth and nonconvex optimization, stochastic optimization, and distributionally robust optimization.
